@@ -121,7 +121,7 @@ Output:
 ### Generate public and private key pair for a secret key
 
 ```bash
-zdp-cli.exe keys 6344505e5641b67aeeb286c6b19653501e56f869bea3c1dce8b1815b84002bc9
+zdp-cli.exe keys --key=6344505e5641b67aeeb286c6b19653501e56f869bea3c1dce8b1815b84002bc9
 ```
 
 Output:
@@ -141,7 +141,7 @@ xZM1sL+nol0OIJAqjeSoSdx0qtPlUrG4Cf9htiB6S0WQ2vMWczBjife7uH1ecswCFMrH3rkNJ7TL3bPg
 ### Get account's balance by a secret key
 
 ```bash
-zdp.exe balance 6344505e5641b67aeeb286c6b19653501e56f869bea3c1dce8b1815b84002bc9
+zdp.exe balance --key=6344505e5641b67aeeb286c6b19653501e56f869bea3c1dce8b1815b84002bc9
 ```
 
 Output:
