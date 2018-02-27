@@ -44,6 +44,7 @@ Output:
 
 ```json
 {
+    "language": "ENGLISH",
     "mnemonics": [
         "globe",
         "card",
@@ -71,6 +72,47 @@ Output:
         "cricket"
     ],
     "secretKey": "6344505e5641b67aeeb286c6b19653501e56f869bea3c1dce8b1815b84002bc9"
+}
+```
+
+You can specify the language of your choice to get a list of mnemonics (CHINESE_SIMPLIFIED, CHINESE_TRADITIONAL, ENGLISH, FRENCH, ITALIAN, JAPANESE, KOREAN, SPANISH)
+
+```bash
+zdp.exe newaccount spanish
+```
+
+Output:
+
+```json
+{
+    "language": "SPANISH",
+    "mnemonics": [
+        "tren",
+        "filtro",
+        "rigor",
+        "hueso",
+        "diablo",
+        "fumar",
+        "larva",
+        "gen",
+        "flauta",
+        "serie",
+        "naranja",
+        "negocio",
+        "balanza",
+        "rotar",
+        "tribu",
+        "oveja",
+        "forro",
+        "contar",
+        "barro",
+        "arte",
+        "mano",
+        "pinza",
+        "todo",
+        "va╠ülido"
+    ],
+    "secretKey": "ee4b3f2937642cbe5ed3155adac65e4ca1b19bbbad3b5ca7007109a883687a77"
 }
 ```
 
