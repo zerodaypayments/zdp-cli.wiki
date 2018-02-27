@@ -78,41 +78,41 @@ Output:
 You can specify the language of your choice to get a list of mnemonics (CHINESE_SIMPLIFIED, CHINESE_TRADITIONAL, ENGLISH, FRENCH, ITALIAN, JAPANESE, KOREAN, SPANISH)
 
 ```bash
-zdp.exe newaccount spanish
+zdp.exe newaccount italian
 ```
 
 Output:
 
 ```json
 {
-    "language": "SPANISH",
+    "language": "ITALIAN",
     "mnemonics": [
-        "tren",
-        "filtro",
-        "rigor",
-        "hueso",
-        "diablo",
-        "fumar",
-        "larva",
-        "gen",
-        "flauta",
-        "serie",
-        "naranja",
-        "negocio",
-        "balanza",
-        "rotar",
-        "tribu",
-        "oveja",
-        "forro",
-        "contar",
-        "barro",
-        "arte",
-        "mano",
-        "pinza",
-        "todo",
-        "va╠ülido"
+        "cloro",
+        "padrone",
+        "pupilla",
+        "gatto",
+        "elmo",
+        "tromba",
+        "urlo",
+        "sinistro",
+        "esultare",
+        "aggancio",
+        "gracile",
+        "cane",
+        "figurato",
+        "africano",
+        "faticare",
+        "stima",
+        "romantico",
+        "ginepro",
+        "narciso",
+        "vapore",
+        "camicia",
+        "egli",
+        "alunno",
+        "zolla"
     ],
-    "secretKey": "ee4b3f2937642cbe5ed3155adac65e4ca1b19bbbad3b5ca7007109a883687a77"
+    "secretKey": "2db2eeb0ade449da3c86854b80958312851c0853c6e5bc0bc61c7aa24486423f"
 }
 ```
 
