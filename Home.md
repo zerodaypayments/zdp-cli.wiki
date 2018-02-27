@@ -116,7 +116,7 @@ Output:
 ### Generate a unique address for an existing account
 
 ```bash
-zdp.exe address 6344505e5641b67aeeb286c6b19653501e56f869bea3c1dce8b1815b84002bc9
+zdp.exe newaddress 6344505e5641b67aeeb286c6b19653501e56f869bea3c1dce8b1815b84002bc9
 ```
 
 Output:
@@ -127,5 +127,5 @@ Output:
 }
 ```
 
-Each request generates a new unique address. You can generate any number of unique addresses for a given account and use them in your transactions. While you can re-use the same address in  your transactions it is advisable to generate a new address for each transaction to guarantee untraceability of your transfers. 
+Each request generates a new unique address. You can generate any number of unique addresses for a given account and use them in your transactions. While you can re-use the same address in  your transactions it is advisable to generate a new address for each transaction to guarantee untraceability of your transfers. Each address starts with "zdp" and its format follows Base58 notation.
 
