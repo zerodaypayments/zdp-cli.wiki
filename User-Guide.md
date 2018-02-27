@@ -158,7 +158,7 @@ Output:
 ### Generate a unique address for an existing account
 
 ```bash
-zdp.exe newaddress 6344505e5641b67aeeb286c6b19653501e56f869bea3c1dce8b1815b84002bc9
+zdp.exe newaddress --key=6344505e5641b67aeeb286c6b19653501e56f869bea3c1dce8b1815b84002bc9
 ```
 
 Output:
