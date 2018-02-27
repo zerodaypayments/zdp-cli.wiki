@@ -78,7 +78,7 @@ Output:
 You can specify the language of your choice to get a list of mnemonics (CHINESE_SIMPLIFIED, CHINESE_TRADITIONAL, ENGLISH, FRENCH, ITALIAN, JAPANESE, KOREAN, SPANISH)
 
 ```bash
-zdp.exe newaccount italian
+zdp.exe newaccount --lang=italian
 ```
 
 Output:
