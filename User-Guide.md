@@ -44,81 +44,14 @@ Output:
 
 ```json
 {
-    "language": "ENGLISH",
-    "mnemonics": [
-        "globe",
-        "card",
-        "bleak",
-        "prosper",
-        "bread",
-        "dice",
-        "river",
-        "express",
-        "shop",
-        "million",
-        "network",
-        "parent",
-        "tornado",
-        "label",
-        "plunge",
-        "stamp",
-        "scrub",
-        "trap",
-        "cluster",
-        "actor",
-        "reunion",
-        "abandon",
-        "quality",
-        "cricket"
-    ],
-    "secretKey": "6344505e5641b67aeeb286c6b19653501e56f869bea3c1dce8b1815b84002bc9"
-}
-```
-
-You can specify the language of your choice to get a list of mnemonics (CHINESE_SIMPLIFIED, CHINESE_TRADITIONAL, ENGLISH, FRENCH, ITALIAN, JAPANESE, KOREAN, SPANISH)
-
-```bash
-zdp.exe newaccount --lang=italian
-```
-
-Output:
-
-```json
-{
-    "language": "ITALIAN",
-    "mnemonics": [
-        "cloro",
-        "padrone",
-        "pupilla",
-        "gatto",
-        "elmo",
-        "tromba",
-        "urlo",
-        "sinistro",
-        "esultare",
-        "aggancio",
-        "gracile",
-        "cane",
-        "figurato",
-        "africano",
-        "faticare",
-        "stima",
-        "romantico",
-        "ginepro",
-        "narciso",
-        "vapore",
-        "camicia",
-        "egli",
-        "alunno",
-        "zolla"
-    ],
-    "secretKey": "2db2eeb0ade449da3c86854b80958312851c0853c6e5bc0bc61c7aa24486423f"
+    "privateKey": "9BA1106DB195F4D2C779AD54DB1399D5B6FCCCFFE0A1C4730CE6C0D5C0323B2D",
+    "publicKey": "0379A92B78152C965995022F3FC4E9FFA048A47A714B7C66D11B91803E7631B99E"
 }
 ```
 
 ***
 
-### Generate public and private key pair for a secret key
+### Generate public key
 
 ```bash
 zdp-cli.exe keys --key=6344505e5641b67aeeb286c6b19653501e56f869bea3c1dce8b1815b84002bc9
