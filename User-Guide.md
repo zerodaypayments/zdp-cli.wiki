@@ -8,7 +8,7 @@ This is a set of commands available to the user to work with ZDP network using a
 
 ### Get current network fee
 ```bash
-zdp.exe fee
+zdp-cli.exe fee
 ```
 Output:
 
@@ -24,7 +24,7 @@ Output:
 
 ### Ping network
 ```bash
-zdp.exe ping
+zdp-cli.exe ping
 ```
 Output:
 
@@ -38,7 +38,7 @@ Output:
 
 ### Create new account 
 ```bash
-zdp.exe newaccount
+zdp-cli.exe newaccount
 ```
 Output:
 
