@@ -56,8 +56,15 @@ Output:
 
 ```json
 {
-    "privateKey": "9BA1106DB195F4D2C779AD54DB1399D5B6FCCCFFE0A1C4730CE6C0D5C0323B2D",
-    "publicKey": "0379A92B78152C965995022F3FC4E9FFA048A47A714B7C66D11B91803E7631B99E"
+    "metadata": {
+        "iso-date": "2018-03-09T07:36:52.255Z",
+        "node": "5F5DA2247BE6C2F396553C706EFF77D2BC2903F1",
+        "time": 1520581012255,
+        "uuid": "182EEEB411647011E3DB47E6922039E3"
+    },
+    "private-key": "2CRcRGmojGivFTXy6GsNdRv56gNJN4dEBeRSLGHTbEoq",
+    "public-key": "265GZzNCURLoCV5kSMMEPkx398vq2BynNtz8DgAa86x98",
+    "response-type": "new-account"
 }
 ```
 
