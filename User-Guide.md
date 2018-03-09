@@ -14,8 +14,14 @@ Output:
 
 ```json
 {
-    "date": 1519649749944,
-    "fee": "0.001"
+    "fee": "0.001",
+    "metadata": {
+        "iso-date": "2018-03-09T03:39:31.087Z",
+        "node": "741782753428B766C2179AE54A4D084AB5FB9A54",
+        "time": 1520566771087,
+        "uuid": "83B3E7A44DF18132D8C96B4293713929"
+    },
+    "response-type": "get-fee"
 }
 ```
 
@@ -30,7 +36,13 @@ Output:
 
 ```json
 {
-    "time": 1519650041693
+    "metadata": {
+        "iso-date": "2018-03-09T03:39:50.198Z",
+        "node": "741782753428B766C2179AE54A4D084AB5FB9A54",
+        "time": 1520566790198,
+        "uuid": "62B6A4F27CA32FE3C6E5535BE57044FC"
+    },
+    "response-type": "ping"
 }
 ```
 
